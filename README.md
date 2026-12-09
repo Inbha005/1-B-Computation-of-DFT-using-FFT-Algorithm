@@ -20,13 +20,14 @@ PC installed with SCILAB
 
 
 ### CALCULATIONS:
-<img width="786" height="1326" alt="image" src="https://github.com/user-attachments/assets/709dfbf7-6715-4564-a27e-e9db5776b90a" />
-<img width="917" height="1510" alt="image" src="https://github.com/user-attachments/assets/6b006dfb-01d2-4f18-b559-845ef787b9e3" />
-<img width="921" height="1427" alt="image" src="https://github.com/user-attachments/assets/6cf9f1df-dd3e-47bd-b109-834d38906f04" />
+<img width="786" height="1326" alt="image" src="https://github.com/user-attachments/assets/7754ed71-5b0a-495c-ae00-3dfb6b11c4fe" />
+<img width="917" height="1510" alt="image" src="https://github.com/user-attachments/assets/558f33ae-8864-417b-aedc-5b6deab76371" />
+<img width="921" height="1427" alt="image" src="https://github.com/user-attachments/assets/5c6806bd-afa4-4a80-af63-4cdbad78157c" />
+
 
 ### SAMPLE OUTPUT:
+<img width="1600" height="1161" alt="image" src="https://github.com/user-attachments/assets/4493a75c-9e00-433f-9a5d-2b95a4f831ee" />
 
-<img width="1600" height="1161" alt="image" src="https://github.com/user-attachments/assets/c1e153ce-27da-4d7f-b2b6-b98cb6098b77" />
 
 ## RESULT:
 <img width="1413" height="487" alt="image" src="https://github.com/user-attachments/assets/bea87f7d-baf3-4062-bd93-261e0a8e2d13" />
