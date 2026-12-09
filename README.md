@@ -1,37 +1,38 @@
-<img width="1413" height="487" alt="image" src="https://github.com/user-attachments/assets/bc455ffc-8e33-4166-9cce-fa358dc7884f" /># EXPT 1b: Computation-of-DFT-using-FFT-ALGORITHM
+ EXPT 1b: Computation-of-DFT-using-FFT-ALGORITHM
 
 ## AIM
 To perform and verify DFT using FFT-ALGORITHM by SCILAB.
+<img width="1600" height="306" alt="image" src="https://github.com/user-attachments/assets/7380c1a3-3a21-418a-a0af-cc185a318e47" />
 
 
 ## APPARATUS REQUIRED
 PC installed with SCILAB
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/eab92cb8-2c33-429e-ae79-96a7047320d0" />
+<img width="1600" height="513" alt="image" src="https://github.com/user-attachments/assets/39a100d0-6414-4ca5-a1e0-24a7c4b236f3" />
+
 
 ## PROGRAM 
 ### DFT FFT-ALGORITHM
-<img width="1600" height="513" alt="image" src="https://github.com/user-attachments/assets/1df3cb0c-7b5f-4b9e-b59d-90e879ba48d9" />
-<img width="786" height="1326" alt="image" src="https://github.com/user-attachments/assets/0f863110-bd2a-40a5-92fd-17bf0649f011" />
-<img width="1044" height="1369" alt="image" src="https://github.com/user-attachments/assets/136142a4-be2d-4d52-9de2-1ca695ca0e01" />
-<img width="1292" height="1600" alt="image" src="https://github.com/user-attachments/assets/ca4d94ed-f8d9-47ee-bf45-385d33a6addb" />
+<img width="1044" height="1369" alt="image" src="https://github.com/user-attachments/assets/10a88dfb-5c91-4cd3-b636-81dd2a7f6481" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/283f83c3-de1a-492e-8390-8b41cc523b96" />
+<img width="988" height="1600" alt="image" src="https://github.com/user-attachments/assets/af8372c9-34b1-4821-a6a9-2ea403229011" />
+<img width="1292" height="1600" alt="image" src="https://github.com/user-attachments/assets/c8fcaa6a-9e01-44f5-9dcf-64a73064d2b1" />
 
 
 
 ### CALCULATIONS:
-
-
-
-<img width="917" height="1510" alt="image" src="https://github.com/user-attachments/assets/17bdf92b-b84b-4845-8aa4-4aba4dccb19a" />
-
+<img width="786" height="1326" alt="image" src="https://github.com/user-attachments/assets/709dfbf7-6715-4564-a27e-e9db5776b90a" />
+<img width="917" height="1510" alt="image" src="https://github.com/user-attachments/assets/6b006dfb-01d2-4f18-b559-845ef787b9e3" />
+<img width="921" height="1427" alt="image" src="https://github.com/user-attachments/assets/6cf9f1df-dd3e-47bd-b109-834d38906f04" />
 
 ### SAMPLE OUTPUT:
 
-<img width="1413" height="487" alt="image" src="https://github.com/user-attachments/assets/d2e97656-53ed-462d-a1a5-5a16cb7bb1a5" />
-
+<img width="1600" height="1161" alt="image" src="https://github.com/user-attachments/assets/c1e153ce-27da-4d7f-b2b6-b98cb6098b77" />
 
 ## RESULT:
+<img width="1413" height="487" alt="image" src="https://github.com/user-attachments/assets/bea87f7d-baf3-4062-bd93-261e0a8e2d13" />
+
 Thus,  DFT using FFT-ALGORITHM for two given sequences were performed and its result was verified.
-<img width="1413" height="487" alt="image" src="https://github.com/user-attachments/assets/7f0afe37-c3df-4778-98b8-32440ddbe862" />
+
 
 
 
